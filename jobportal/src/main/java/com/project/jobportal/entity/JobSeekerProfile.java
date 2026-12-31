@@ -141,6 +141,14 @@ public class JobSeekerProfile {
         this.profilePhoto = profilePhoto;
     }
 
+    @Transient
+    public String getPhotosImagePath() {
+        if (profilePhoto == null) {
+            return null;
+        }
+        return "/photos/jobseeker/" + userAccountId + "/" + profilePhoto;
+    }
+
     public List<Skills> getSkills() {
         return skills;
     }
