@@ -125,7 +125,7 @@
 
                 <a sec:authorize="hasAuthority('Recruiter')"
                    class="nav-link"
-                   th:href="@{/recruiter-profile/}">
+                   th:href="@{/recruiter/profile/}">
 
                     <i class="fa-solid fa-pencil"></i>
                     Edit Account
@@ -136,17 +136,24 @@
 
         </ul>
 
+        <img
+                class="rounded-circle me-3"
+                height="50px"
+                width="50x"
+                th:if="${user.photosImagePath!=null}"
+                th:src="@{${user?.photosImagePath}}"
+        />
 
         <!-- Logged-in User Information -->
 
         <label th:if="${user != null and user.firstName != null and user.lastName != null}"
                th:text="${user.firstName + ' ' + user.lastName}"
-               class="nav-item nav-link px-2 me-3">
+               class="user-name px-2 me-3">
         </label>
 
         <label th:if="${user == null or user.firstName == null or user.lastName == null}"
                th:text="${username}"
-               class="nav-item nav-link px-2 me-3">
+               class="user-name px-2 me-3">
         </label>
 
         <!-- Logout -->
