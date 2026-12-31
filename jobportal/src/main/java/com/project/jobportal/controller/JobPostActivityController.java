@@ -25,9 +25,9 @@ public class JobPostActivityController {
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
         if(!(authentication instanceof AnonymousAuthenticationToken)) {
             String currentUsername = authentication.getName();
-            model.addAttribute("Username: ", currentUsername);
+            model.addAttribute("username: ", currentUsername);
         }
-        model.addAttribute("User", currentUserProfile);
+        model.addAttribute("user", currentUserProfile);
         return  "dashboard";
     }
 }
