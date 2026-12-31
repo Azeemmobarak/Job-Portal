@@ -184,6 +184,12 @@ header .navbar-nav {
 header.navbar > label {
   margin-left: 3%;
 }
+.user-name,
+.user-name:hover,
+.user-name:focus {
+  color: #ffffff !important;
+  cursor: default;
+}
 label.nav-item {
   color: white;
   box-sizing: border-box;
@@ -248,7 +254,7 @@ div.box {
   box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.15);
 }
 label.large-label {
-  font-style: medium;
+  font-style: normal;
   font-size: 24px;
   line-height: 29px;
   font-weight: 500;
